@@ -1,4 +1,4 @@
-# Dreamhole · 青春余影
+# Dreamhole · 梦核·青春余影
 
 ![Dreamhole《青春余影》展廊封面，空教室与毕业照悬在带雾的环形走廊两侧](assets/cover.jpg)
 
